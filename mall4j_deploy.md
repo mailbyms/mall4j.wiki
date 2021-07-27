@@ -35,7 +35,7 @@ git clone https://gitee.com/gz-yami/mall4v
 ## 二、部署数据库 MySQL
 
 1. 使用 docker-compose 部署即可。
-2. 把主程序代码目录里的 `mall4j/db/yami_shop.sql` 放到 initdb 下，第一次启动时初始化数据库
+2. 启动前把主程序代码目录里的 `mall4j/db/yami_shop.sql` 放到 initdb 下，第一次启动时会初始化数据库
 
 docker-compose.yml:
 
@@ -239,7 +239,7 @@ server {
 
 ```
 # 修改 mall4m/utils/config.js
- domain = "http://192.168.1.70:81"; //统一接口域名，测试环境
+ domain = "http://192.168.1.70:8112"; //统一接口域名，测试环境
 ```
 
 
@@ -253,8 +253,8 @@ server {
 ```
 # 修改 utils/config.js
 var mpAppId = '你的微信app id，与后台接口参数填的一致'
-var domain = "http://192.168.1.70:81"; //统一接口域名，测试环境
-var wsDomain = "ws://192.168.1.70:81"; //统一接口域名，测试环境
+var domain = "http://192.168.1.70:8112"; //统一接口域名，测试环境
+var wsDomain = "ws://192.168.1.70:8112"; //统一接口域名，测试环境
 ```
 
 ### 修改工具类代码
