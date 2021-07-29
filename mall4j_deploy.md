@@ -123,6 +123,8 @@ networks:
 
 
 ## 四、编译运行接口项目
+<font color=red>注意 JDK 版本，官方要求为 JDK 8 。实测 Oracle JDK 1.8.0*221 不可以，OpenJDK 1.8.0*292 可以。</font>
+
 
 ### 修改管理后台接口配置
 
